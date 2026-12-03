@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: skeleton-loader-generator
+abstract: "CLI and JS library that generates SVG skeleton loading placeholders matching any layout \u2014 cards, tables, forms, text blocks \u2014 from a simple declarative schema"
+authors:
+  - name: "jare20895"
+license: MIT
+repository-code: https://github.com/jare20895/skeleton-loader-generator
